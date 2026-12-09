@@ -10,4 +10,4 @@ What is a repo?
  a repo is a project that can have many files inside of it of code, or whatever you want to have on it.
 
 what is commit?
- 
+ commit is like saving a file and committing it.
